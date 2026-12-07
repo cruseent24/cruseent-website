@@ -91,6 +91,7 @@ h1,h2,h3{font-family:var(--display);text-transform:uppercase;line-height:.95;mar
         <a class="btn solid" href="tel:+13182900283">Call or text (318) 290-0283</a>
         <a class="btn" href="#services">See what we do</a>
         <a class="btn" href="#rv">RV repair</a>
+        <a class="btn" href="#smart">Smart home</a>
       </div>
       <a class="stars" href="https://www.google.com/maps/search/?api=1&amp;query=Cruse+Enterprises+of+LA+Pollock+LA"><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <b>4.8</b> on Google &middot; 42 reviews</a>
     </div>
@@ -149,7 +150,7 @@ h1,h2,h3{font-family:var(--display);text-transform:uppercase;line-height:.95;mar
 <section class="band" id="services">
   <div class="wrap">
     <h2>What we do</h2>
-    <p class="lede">Lights, the power behind them, the screens and the controls, all from the same people. RV owners, keep scrolling: that has its own section.</p>
+    <p class="lede">Lights, the power behind them, the screens and the controls, all from the same people. Smart home, design work and RV repair each have their own section below.</p>
     <div class="svc">
       <article class="big">
         <span class="tag">Signature</span>
@@ -175,6 +176,104 @@ h1,h2,h3{font-family:var(--display);text-transform:uppercase;line-height:.95;mar
         <p>Lighting, climate and wall panels tied into one system that runs inside your house and keeps working when the internet is down.</p>
         <ul><li>Local control</li><li>Wall panels</li><li>Wi-Fi &amp; networks</li></ul>
       </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.smart{background:var(--night-2);border-block:1px solid #17393d}
+.smart .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:44px;align-items:center}
+.smart h2 em,.design h2 em{font-style:normal;color:var(--amber)}
+.ticks{margin:0 0 22px;padding:0;list-style:none;display:grid;gap:10px}
+.ticks li{padding-left:22px;position:relative;color:#d3ddd9}
+.ticks li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:50%;background:var(--amber)}
+.ticks b{color:var(--cream)}
+.three{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.three span{font-family:var(--display);font-size:20px;font-weight:800;text-transform:uppercase;letter-spacing:.03em;color:#1a1205;background:var(--amber);border-radius:8px;padding:6px 12px}
+.wp{background:#020b0d;border:10px solid #14181a;border-radius:22px;padding:16px;box-shadow:0 0 0 1px #2b5458,0 22px 60px rgba(0,0,0,.55);max-width:420px;margin-inline:auto;width:100%}
+.wp header{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px;font-weight:700}
+.wp header small{color:var(--muted);font-weight:600}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.tiles button{font:600 15px var(--body);text-align:left;color:var(--cream);background:#0e2a2e;border:1.5px solid #1d4a4e;border-radius:14px;padding:14px;cursor:pointer;min-height:76px;display:flex;flex-direction:column;justify-content:space-between;gap:8px;transition:background .2s,border-color .2s}
+.tiles button small{font-weight:600;color:var(--muted)}
+.tiles button[aria-pressed="true"]{background:var(--amber);border-color:var(--amber);color:#1a1205}
+.tiles button[aria-pressed="true"] small{color:#4a3508}
+.wpnote{text-align:center;color:var(--muted);font-size:13px;margin:12px 0 0}
+@media (max-width:820px){.smart .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band smart" id="smart">
+  <div class="wrap">
+    <div>
+      <h2>Every control in the house on <em>one panel</em></h2>
+      <p class="lede">Lights, screens, gate, thermostat and the rest usually come with five different apps. We bring them into one control panel that runs inside your house.</p>
+      <div class="three"><span>Full local control</span><span>No monthly cost</span><span>No internet needed</span></div>
+      <ul class="ticks">
+        <li><b>Shelly controls behind your regular switches.</b> Every light still works by hand, and nobody has to learn an app to turn on the kitchen.</li>
+        <li><b>Wall panels and scenes.</b> One touch for movie night, goodnight, or everything off.</li>
+        <li><b>One system for all of it.</b> Lights, roofline shows, patio screens, gates, climate, even the sauna.</li>
+        <li><b>Yours, not rented.</b> No subscription, and it keeps working when the internet is down. Phone access from away is there if you want it.</li>
+        <li><b>Solid Wi-Fi and network to back it up.</b> We set up the network the smart gear rides on.</li>
+      </ul>
+      <a class="btn solid" href="tel:+13182900283">Talk through your house</a>
+    </div>
+    <div>
+      <div class="wp" role="group" aria-label="Demo wall panel">
+        <header><span>Home</span><small>Demo panel</small></header>
+        <div class="tiles">
+          <button type="button" aria-pressed="true">Porch lights<small>On</small></button>
+          <button type="button" aria-pressed="false">Patio screens<small>Up</small></button>
+          <button type="button" aria-pressed="false">Front gate<small>Closed</small></button>
+          <button type="button" aria-pressed="true">Roofline show<small>Warm white</small></button>
+          <button type="button" aria-pressed="false">Movie night<small>Scene</small></button>
+          <button type="button" aria-pressed="false">Goodnight<small>Scene</small></button>
+        </div>
+      </div>
+      <p class="wpnote">Tap a tile. This is the kind of panel we put on your wall.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.design .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}
+.bp{background:#0a2540;border:1px solid #1f4d7a;border-radius:14px;padding:10px;box-shadow:0 22px 60px rgba(0,0,0,.5)}
+.bp svg{display:block;width:100%;height:auto}
+.bp text{font-family:var(--body);fill:#cfe3f7}
+@media (max-width:820px){.design .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band design" id="design">
+  <div class="wrap">
+    <div class="bp">
+      <svg viewBox="0 0 560 380" role="img" aria-label="Sample electrical layout drawing with lights, switches, receptacles, a panel and a marked-up revision">
+        <defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#143a5e" stroke-width="1"/></pattern></defs>
+        <rect width="560" height="380" fill="url(#grid)"/>
+        <g fill="none" stroke="#e8f2fc" stroke-width="4" stroke-linejoin="round"><path d="M30 30H530V300H30Z"/><path d="M300 30V120M300 160V200"/><path d="M30 200H120M160 200H420M460 200H530"/></g>
+        <g fill="none" stroke="#7fb2e0" stroke-width="1.5"><path d="M300 120a40 40 0 0 1 40 40"/><path d="M120 200a40 40 0 0 0 40 40"/><path d="M420 200a40 40 0 0 0 40 40"/></g>
+        <g font-size="12" font-weight="700" letter-spacing="2"><text x="120" y="58">KITCHEN</text><text x="390" y="58">DEN</text><text x="236" y="288">COVERED PORCH</text></g>
+        <g fill="none" stroke="#ffd98a" stroke-width="2"><circle cx="110" cy="110" r="8"/><path d="M102 110h16M110 102v16"/><circle cx="220" cy="110" r="8"/><path d="M212 110h16M220 102v16"/><circle cx="415" cy="115" r="8"/><path d="M407 115h16M415 107v16"/><circle cx="150" cy="255" r="8"/><path d="M142 255h16M150 247v16"/><circle cx="410" cy="255" r="8"/><path d="M402 255h16M410 247v16"/></g>
+        <g fill="none" stroke="#ffd98a" stroke-width="1.5" stroke-dasharray="5 4"><path d="M286 172Q250 120 228 112"/><path d="M118 110Q165 80 212 108"/><path d="M314 172Q370 150 407 118"/><path d="M175 214Q160 235 156 249"/><path d="M158 255Q280 225 402 255"/></g>
+        <g font-size="13" font-weight="700"><text x="280" y="182" style="fill:#ffd98a">S</text><text x="308" y="182" style="fill:#ffd98a">S</text><text x="170" y="216" style="fill:#ffd98a">S</text></g>
+        <g fill="none" stroke="#9fe0d8" stroke-width="2"><circle cx="60" cy="38" r="6"/><path d="M57 30v-6M63 30v-6" transform="translate(0 8)"/><circle cx="250" cy="38" r="6"/><circle cx="522" cy="100" r="6"/><circle cx="360" cy="192" r="6"/><circle cx="480" cy="38" r="6"/><circle cx="38" cy="150" r="6"/></g>
+        <rect x="500" y="150" width="26" height="40" fill="#e8f2fc"/><text x="470" y="145" font-size="10" font-weight="700">PANEL A</text>
+        <rect x="140" y="132" width="90" height="36" rx="3" fill="none" stroke="#e8f2fc" stroke-width="2"/><text x="163" y="154" font-size="10">ISLAND</text>
+        <path d="M128 128q10-12 22-4q12-12 24-2q14-10 26 0q14-8 24 4q14 2 12 16q10 12-2 22q2 14-14 14q-10 10-24 2q-12 10-24 0q-14 8-24-2q-16 2-18-12q-12-10-4-22q-4-12 2-16Z" fill="none" stroke="#f5a623" stroke-width="2.5"/>
+        <path d="M240 128L326 86" stroke="#f5a623" stroke-width="2"/>
+        <text x="332" y="82" font-size="11" font-weight="700" style="fill:#f5a623">REV 2</text><text x="332" y="96" font-size="10" style="fill:#f5a623">Add island circuit</text>
+        <g fill="#0a2540" stroke="#e8f2fc" stroke-width="1.5"><rect x="330" y="316" width="200" height="50"/></g>
+        <text x="340" y="334" font-size="10" font-weight="700" letter-spacing="1">CRUSE ENTERPRISES OF LA</text><text x="340" y="348" font-size="10">E-1 Electrical layout</text><text x="340" y="360" font-size="9" style="fill:#7fb2e0">Sample drawing</text>
+        <g font-size="10"><circle cx="40" cy="328" r="6" fill="none" stroke="#ffd98a" stroke-width="2"/><text x="52" y="332">Light</text><text x="96" y="332" font-weight="700" style="fill:#ffd98a">S</text><text x="108" y="332">Switch</text><circle cx="164" cy="328" r="5" fill="none" stroke="#9fe0d8" stroke-width="2"/><text x="175" y="332">Receptacle</text><path d="M40 350h24" stroke="#ffd98a" stroke-width="1.5" stroke-dasharray="5 4"/><text x="70" y="354">Switch leg</text><path d="M140 350h24" stroke="#f5a623" stroke-width="2.5"/><text x="170" y="354">Revision</text></g>
+      </svg>
+    </div>
+    <div>
+      <h2>We design it <em>before we wire it</em></h2>
+      <p class="lede">Bring us your house plans, a remodel sketch, or just a photo of the room. You see how it lays out on paper before a single hole gets cut.</p>
+      <ul class="ticks">
+        <li><b>Electrical layouts from your plans.</b> Lights, switches, receptacles and circuits placed room by room.</li>
+        <li><b>Plan changes marked up clearly.</b> Moving a wall or adding an island? We redraw it and flag what changed.</li>
+        <li><b>Lighting previews on your own house.</b> See roofline and landscape lighting on a photo of your home before you buy.</li>
+        <li><b>Remodel layouts.</b> Cabinets, devices and fixtures drawn to scale so the trades all work from the same page.</li>
+        <li><b>Material lists from the drawing.</b> The count comes off the plan, so the bid matches the job.</li>
+      </ul>
+      <a class="btn" href="#contact">Send us your plans</a>
     </div>
   </div>
 </section>
@@ -325,6 +424,7 @@ footer{border-top:1px solid #17393d;padding:22px 0 34px;color:var(--muted);font-
     });
   });
   run('warm');
+  [].forEach.call(document.querySelectorAll('.tiles button'),function(b){b.addEventListener('click',function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true')})});
   document.getElementById('yr').textContent=new Date().getFullYear();
 })();
 </script>
