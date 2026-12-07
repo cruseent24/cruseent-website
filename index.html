@@ -4,83 +4,27 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cruse Enterprises of LA</title>
-<meta name="claude:search" content="Website for Cruse Enterprises of LA, an electrical, outdoor lighting and patio screen contractor in Pollock, Louisiana. Visitors read the services, try a light show demo on a house roofline, and find the phone number and email. Dark night-sky look with teal and amber, small business home page.">
-<meta name="description" content="Cruse Enterprises of LA: electrical work, permanent outdoor lighting and custom light shows, motorized patio screens, mobile RV repair and smart home systems. Based in Pollock, serving Central Louisiana.">
+<meta name="claude:search" content="Website for Cruse Enterprises of LA, an electrical, outdoor lighting, patio screen, smart home and mobile RV repair contractor in Pollock, Louisiana. Visitors pick a service, try a light show and a wall panel demo, and find the phone number. Dark night-sky look with teal and amber; small business site with pages for lighting, screens and RV repair.">
+<meta name="description" content="Cruse Enterprises of LA: electrical work and design, permanent outdoor lighting and custom light shows, SunPro motorized patio screens, smart home systems and mobile RV repair. Based in Pollock, serving Central Louisiana.">
 <link rel="icon" href="logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Electrician","name":"Cruse Enterprises of LA","url":"https://www.cruseent.com/","telephone":"+1-318-290-0283","email":"jay@cruseent.com","image":"https://www.cruseent.com/logo.jpg","address":{"@type":"PostalAddress","addressLocality":"Pollock","addressRegion":"LA","postalCode":"71467","addressCountry":"US"},"areaServed":"Central Louisiana","knowsAbout":["Electrical contracting","Permanent outdoor LED lighting","Custom light shows","Motorized patio screens","RV repair","Crazy Seal RV roof systems","Smart home systems"]}
+{"@context":"https://schema.org","@type":"Electrician","name":"Cruse Enterprises of LA","url":"https://www.cruseent.com/","telephone":"+1-318-290-0283","email":"jay@cruseent.com","image":"https://www.cruseent.com/logo.jpg","address":{"@type":"PostalAddress","addressLocality":"Pollock","addressRegion":"LA","postalCode":"71467","addressCountry":"US"},"areaServed":"Central Louisiana","knowsAbout":["Electrical contracting","Electrical design and layout","Permanent outdoor LED lighting","Custom light shows","SunPro motorized patio screens","Smart home systems","Mobile RV repair","Crazy Seal RV roof systems"]}
 </script>
-<style>
-/* Plan: one night scene. The house with a live roofline light show is the single bold element; everything else stays quiet. Single dark theme by choice. */
-:root{
-  --night:#06181b; --night-2:#0b2428; --teal:#0f5f63; --teal-hi:#39b3ad; --amber:#f5a623; --cream:#f4ecdc; --muted:#9db5b3;
-  --display:"Big Shoulders Display","Arial Narrow",Impact,sans-serif; --body:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
-  color-scheme:dark;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--night);color:var(--cream);font:400 17px/1.6 var(--body)}
-a{color:inherit}
-h1,h2,h3{font-family:var(--display);text-transform:uppercase;line-height:.95;margin:0;text-wrap:balance;letter-spacing:.01em}
-.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
 </head>
 <body>
-
-<style>
-.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
-.brand img{width:56px;height:56px;border-radius:50%;background:#fff;display:block}
-.brand b{font-family:var(--display);font-size:26px;font-weight:900;letter-spacing:.04em;line-height:1}
-.brand span{display:block;font-size:11px;letter-spacing:.22em;color:var(--teal-hi);font-weight:700}
-.call{display:inline-flex;align-items:center;gap:8px;background:var(--amber);color:#1a1205;font-weight:700;text-decoration:none;padding:10px 18px;border-radius:999px;white-space:nowrap}
-.call:hover{background:#ffbd4a}
-.brand span{white-space:nowrap}
-@media (max-width:520px){.call{padding:9px 14px;font-size:14px}.brand img{width:46px;height:46px}.brand b{font-size:22px}.brand span{font-size:9px;letter-spacing:.16em}}
-</style>
+<div class="rvbar"><div class="wrap"><span>Here for RV repair?</span><a href="rv.html">Go straight to RV services &rarr;</a></div></div>
 <header class="wrap top">
-  <a class="brand" href="#top" aria-label="Cruse Enterprises of LA home">
+  <a class="brand" href="index.html" aria-label="Cruse Enterprises of LA home">
     <img src="logo.jpg" alt="Cruse Enterprises of LA logo" width="56" height="56">
     <div><b>CRUSE</b><span>ENTERPRISES OF LA</span></div>
   </a>
+  <nav class="nav" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="index.html#design">Electrical &amp; design</a><a href="lighting.html">Outdoor lighting</a><a href="screens.html">Patio screens</a><a href="index.html#smart">Smart home</a><a href="rv.html" class="rvlink">RV repair</a></nav>
   <a class="call" href="tel:+13182900283">Call (318) 290-0283</a>
 </header>
-
-<style>
-.hero{position:relative;overflow:hidden;background:radial-gradient(1200px 500px at 70% 110%,#12393d 0%,transparent 60%),linear-gradient(#06181b,#0a2226)}
-.hero .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:32px;align-items:center;padding-top:36px;padding-bottom:48px}
-.hero h1{font-size:clamp(42px,5.2vw,76px);font-weight:900}
-@media (min-width:861px){.hero h1{white-space:nowrap}}
-.hero h1 em{font-style:normal;color:var(--amber);text-shadow:0 0 28px rgba(245,166,35,.45)}
-.hero p{max-width:34em;color:#d3ddd9;font-size:19px;margin:20px 0 26px}
-.cta{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-block;padding:13px 22px;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid var(--teal-hi)}
-.btn.solid{background:var(--amber);border-color:var(--amber);color:#1a1205}
-.btn:hover{transform:translateY(-2px)}
-.btn{transition:transform .15s}
-.stars{display:inline-block;margin-top:18px;text-decoration:none;color:#d3ddd9;font-weight:600}
-.stars span{color:var(--amber);letter-spacing:2px}
-.stars b{color:var(--cream)}
-.stars:hover{text-decoration:underline}
-.stage{min-width:0}
-.stage svg{width:100%;height:auto;display:block}
-.px{fill:currentColor;filter:drop-shadow(0 0 5px currentColor) drop-shadow(0 0 12px currentColor);transition:color .35s}
-.scr{animation:roll 8s ease-in-out infinite alternate}
-.s2{transform:translateY(-62px);animation-delay:-2.6s}
-.s3{transform:translateY(-110px);animation-delay:-5.2s}
-@keyframes roll{0%,12%{transform:translateY(-112px)}88%,100%{transform:translateY(0)}}
-.shows{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px;align-items:center}
-.shows small{color:var(--muted);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:12px;margin-right:4px}
-.shows button{font:600 14px var(--body);color:var(--cream);background:transparent;border:1.5px solid #2b5458;border-radius:999px;padding:8px 14px;cursor:pointer}
-.shows button:hover{border-color:var(--teal-hi)}
-.shows button[aria-pressed="true"]{background:var(--cream);color:#0a2226;border-color:var(--cream)}
-@media (max-width:860px){.hero .wrap{grid-template-columns:1fr;padding-top:16px}}
-</style>
 <main id="top">
 <section class="hero">
   <div class="wrap">
@@ -89,9 +33,8 @@ h1,h2,h3{font-family:var(--display);text-transform:uppercase;line-height:.95;mar
       <p>Electrical work, permanent roofline lighting with custom light shows, motorized patio screens, and mobile RV repair. One local crew out of Pollock, serving Central Louisiana.</p>
       <div class="cta">
         <a class="btn solid" href="tel:+13182900283">Call or text (318) 290-0283</a>
-        <a class="btn" href="#services">See what we do</a>
-        <a class="btn" href="#rv">RV repair</a>
-        <a class="btn" href="#smart">Smart home</a>
+        <a class="btn" href="#services">See what we can do</a>
+        <a class="btn" href="rv.html">RV repair</a>
       </div>
       <a class="stars" href="https://www.google.com/maps/search/?api=1&amp;query=Cruse+Enterprises+of+LA+Pollock+LA"><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <b>4.8</b> on Google &middot; 42 reviews</a>
     </div>
@@ -132,115 +75,20 @@ h1,h2,h3{font-family:var(--display);text-transform:uppercase;line-height:.95;mar
     </div>
   </div>
 </section>
-
-<style>
-.band{padding:64px 0}
-.band h2{font-size:clamp(36px,5vw,60px);font-weight:800}
-.band .lede{color:var(--muted);max-width:40em;margin:12px 0 32px}
-.svc{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
-.svc article{grid-column:span 3;background:var(--night-2);border:1px solid #17393d;border-radius:14px;padding:24px;min-width:0}
-.svc article.big{grid-column:span 3;border-color:var(--teal);background:linear-gradient(160deg,#0f3b3f,#0b2428)}
-.svc h3{font-size:30px;font-weight:800;color:var(--cream)}
-.svc .tag{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--amber)}
-.svc p{margin:10px 0 12px;color:#d3ddd9}
-.svc ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
-.svc li{font-size:13px;font-weight:600;border:1px solid #2b5458;border-radius:999px;padding:4px 10px;color:#cfe6e3}
-@media (max-width:860px){.svc article,.svc article.big{grid-column:span 6}}
-</style>
 <section class="band" id="services">
   <div class="wrap">
-    <h2>What we do</h2>
-    <p class="lede">Lights, the power behind them, the screens and the controls, all from the same people. Smart home, design work and RV repair each have their own section below.</p>
-    <div class="svc">
-      <article class="big">
-        <span class="tag">Signature</span>
-        <h3>Permanent lighting &amp; light shows</h3>
-        <p>Low-profile LED lights mounted along your roofline that stay up all year. Soft white on a normal night, a full custom show for holidays and game days, all from your phone.</p>
-        <ul><li>Homes</li><li>Businesses</li><li>Custom shows</li><li>Phone control</li></ul>
-      </article>
-      <article class="big">
-        <span class="tag">Core trade</span>
-        <h3>Electrical</h3>
-        <p>New construction wiring, remodels, panels, service calls and commercial lighting. We also wire docks, boathouses and boat lifts.</p>
-        <ul><li>New homes</li><li>Remodels</li><li>Service calls</li><li>Docks &amp; boat lifts</li><li>Commercial lighting</li></ul>
-      </article>
-      <article>
-        <span class="tag">Outdoor living</span>
-        <h3>Motorized patio screens</h3>
-        <p>Screens that roll down at the push of a button to cut sun, bugs and wind, then disappear when you want the view back.</p>
-        <ul><li>Porches</li><li>Patios</li><li>Remote control</li></ul>
-      </article>
-      <article>
-        <span class="tag">Controls</span>
-        <h3>Smart home</h3>
-        <p>Lighting, climate and wall panels tied into one system that runs inside your house and keeps working when the internet is down.</p>
-        <ul><li>Local control</li><li>Wall panels</li><li>Wi-Fi &amp; networks</li></ul>
-      </article>
+    <h2>What we can do</h2>
+    <p class="lede">Pick what you came for. Each one has its own page with the details, because the details are the job.</p>
+    <div class="doors">
+      <a class="door big" href="#design"><span class="tag">Core trade</span><h3>Electrical &amp; design</h3><p>New homes, remodels, panels, docks and boat lifts, commercial lighting. Laid out on paper before we wire it.</p><span class="go">See how we design a job &rarr;</span></a>
+      <a class="door big" href="lighting.html"><span class="tag">Signature</span><h3>Permanent lighting &amp; light shows</h3><p>From clean white roofline lighting to a full yard show with the house and the trees running together.</p><span class="go">See the lighting page &rarr;</span></a>
+      <a class="door big" href="screens.html"><span class="tag">Authorized SunPro dealer</span><h3>Motorized patio screens</h3><p>Screens up to 30 feet wide that roll down at the push of a button. Sun, bugs and weather stay out.</p><span class="go">See the screens page &rarr;</span></a>
+      <a class="door big" href="#smart"><span class="tag">Controls</span><h3>Smart home</h3><p>Every control in the house on one panel. Full local control, no monthly cost, no internet needed.</p><span class="go">See the smart home section &rarr;</span></a>
+      <a class="door rvdoor" href="rv.html"><img src="rv-logo.jpg" alt="Cruse Enterprises of LA RV Services logo" width="640" height="489"><div><span class="tag">RV owners start here</span><h3>Mobile RV repair</h3><p>We come to your house, storage lot or campsite. A/C, slides, electrical, generators and Crazy Seal lifetime roofs.</p><span class="go">Go to RV services &rarr;</span></div></a>
     </div>
   </div>
 </section>
-
-<style>
-.smart{background:var(--night-2);border-block:1px solid #17393d}
-.smart .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:44px;align-items:center}
-.smart h2 em,.design h2 em{font-style:normal;color:var(--amber)}
-.ticks{margin:0 0 22px;padding:0;list-style:none;display:grid;gap:10px}
-.ticks li{padding-left:22px;position:relative;color:#d3ddd9}
-.ticks li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:50%;background:var(--amber)}
-.ticks b{color:var(--cream)}
-.three{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
-.three span{font-family:var(--display);font-size:20px;font-weight:800;text-transform:uppercase;letter-spacing:.03em;color:#1a1205;background:var(--amber);border-radius:8px;padding:6px 12px}
-.wp{background:#020b0d;border:10px solid #14181a;border-radius:22px;padding:16px;box-shadow:0 0 0 1px #2b5458,0 22px 60px rgba(0,0,0,.55);max-width:420px;margin-inline:auto;width:100%}
-.wp header{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px;font-weight:700}
-.wp header small{color:var(--muted);font-weight:600}
-.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.tiles button{font:600 15px var(--body);text-align:left;color:var(--cream);background:#0e2a2e;border:1.5px solid #1d4a4e;border-radius:14px;padding:14px;cursor:pointer;min-height:76px;display:flex;flex-direction:column;justify-content:space-between;gap:8px;transition:background .2s,border-color .2s}
-.tiles button small{font-weight:600;color:var(--muted)}
-.tiles button[aria-pressed="true"]{background:var(--amber);border-color:var(--amber);color:#1a1205}
-.tiles button[aria-pressed="true"] small{color:#4a3508}
-.wpnote{text-align:center;color:var(--muted);font-size:13px;margin:12px 0 0}
-@media (max-width:820px){.smart .wrap{grid-template-columns:1fr}}
-</style>
-<section class="band smart" id="smart">
-  <div class="wrap">
-    <div>
-      <h2>Every control in the house on <em>one panel</em></h2>
-      <p class="lede">Lights, screens, gate, thermostat and the rest usually come with five different apps. We bring them into one control panel that runs inside your house.</p>
-      <div class="three"><span>Full local control</span><span>No monthly cost</span><span>No internet needed</span></div>
-      <ul class="ticks">
-        <li><b>Shelly controls behind your regular switches.</b> Every light still works by hand, and nobody has to learn an app to turn on the kitchen.</li>
-        <li><b>Wall panels and scenes.</b> One touch for movie night, goodnight, or everything off.</li>
-        <li><b>One system for all of it.</b> Lights, roofline shows, patio screens, gates, climate, even the sauna.</li>
-        <li><b>Yours, not rented.</b> No subscription, and it keeps working when the internet is down. Phone access from away is there if you want it.</li>
-        <li><b>Solid Wi-Fi and network to back it up.</b> We set up the network the smart gear rides on.</li>
-      </ul>
-      <a class="btn solid" href="tel:+13182900283">Talk through your house</a>
-    </div>
-    <div>
-      <div class="wp" role="group" aria-label="Demo wall panel">
-        <header><span>Home</span><small>Demo panel</small></header>
-        <div class="tiles">
-          <button type="button" aria-pressed="true">Porch lights<small>On</small></button>
-          <button type="button" aria-pressed="false">Patio screens<small>Up</small></button>
-          <button type="button" aria-pressed="false">Front gate<small>Closed</small></button>
-          <button type="button" aria-pressed="true">Roofline show<small>Warm white</small></button>
-          <button type="button" aria-pressed="false">Movie night<small>Scene</small></button>
-          <button type="button" aria-pressed="false">Goodnight<small>Scene</small></button>
-        </div>
-      </div>
-      <p class="wpnote">Tap a tile. This is the kind of panel we put on your wall.</p>
-    </div>
-  </div>
-</section>
-
-<style>
-.design .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}
-.bp{background:#0a2540;border:1px solid #1f4d7a;border-radius:14px;padding:10px;box-shadow:0 22px 60px rgba(0,0,0,.5)}
-.bp svg{display:block;width:100%;height:auto}
-.bp text{font-family:var(--body);fill:#cfe3f7}
-@media (max-width:820px){.design .wrap{grid-template-columns:1fr}}
-</style>
-<section class="band design" id="design">
+<section class="band design alt" id="design">
   <div class="wrap">
     <div class="bp">
       <svg viewBox="0 0 560 380" role="img" aria-label="Sample electrical layout drawing with lights, switches, receptacles, a panel and a marked-up revision">
@@ -277,61 +125,38 @@ h1,h2,h3{font-family:var(--display);text-transform:uppercase;line-height:.95;mar
     </div>
   </div>
 </section>
-
-<style>
-.rv{background:linear-gradient(180deg,#0b2428,#06181b);border-top:1px solid #17393d}
-.rv .wrap{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:40px;align-items:center}
-.rv .badge{background:#fff;border-radius:18px;padding:18px;box-shadow:0 0 0 1px #17393d,0 18px 50px rgba(0,0,0,.45)}
-.rv .badge img{display:block;width:100%;height:auto}
-.rv h2 em{font-style:normal;color:var(--amber)}
-.rv ul{margin:0 0 26px;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 24px}
-.rv li{padding-left:22px;position:relative;color:#d3ddd9}
-.rv li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:50%;background:var(--amber)}
-.roof{border:1px solid var(--teal);border-left:4px solid var(--amber);border-radius:12px;padding:18px 20px;margin:0 0 26px;background:linear-gradient(160deg,#0f3b3f,#0b2428)}
-.roof .tag{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--amber)}
-.roof h3{font-size:30px;font-weight:800}
-.roof p{margin:8px 0 0;color:#d3ddd9}
-@media (max-width:760px){.rv .wrap{grid-template-columns:1fr}.rv .badge{max-width:300px}.rv ul{grid-template-columns:1fr}}
-</style>
-<section class="band rv" id="rv">
+<section class="band smart" style="background:none;border:0" id="smart">
   <div class="wrap">
-    <div class="badge"><img src="rv-logo.jpg" alt="Cruse Enterprises of LA RV Services logo" width="640" height="490"></div>
     <div>
-      <h2>RV trouble? <em>We come to you.</em></h2>
-      <p class="lede">Mobile RV repair at your house, your storage lot or your campsite. No towing it to a shop and waiting weeks.</p>
-      <ul>
-        <li>Air conditioners and control boards</li>
-        <li>Slide-outs, including hydraulic</li>
-        <li>12-volt and shore power electrical</li>
-        <li>Generators and transfer switches</li>
-        <li>Lighting and LED upgrades</li>
-        <li>Warranty repair work</li>
-        <li>Roof leaks and Crazy Seal roofs</li>
-        <li>Diagnosis at your site</li>
+      <h2>Every control in the house on <em>one panel</em></h2>
+      <p class="lede">Lights, screens, gate, thermostat and the rest usually come with five different apps. We bring them into one control panel that runs inside your house.</p>
+      <div class="three"><span>Full local control</span><span>No monthly cost</span><span>No internet needed</span></div>
+      <ul class="ticks">
+        <li><b>Shelly controls behind your regular switches.</b> Every light still works by hand, and nobody has to learn an app to turn on the kitchen.</li>
+        <li><b>Wall panels and scenes.</b> One touch for movie night, goodnight, or everything off.</li>
+        <li><b>One system for all of it.</b> Lights, roofline shows, patio screens, gates, climate, even the sauna.</li>
+        <li><b>Yours, not rented.</b> No subscription, and it keeps working when the internet is down. Phone access from away is there if you want it.</li>
+        <li><b>Solid Wi-Fi and network to back it up.</b> We set up the network the smart gear rides on.</li>
       </ul>
-      <div class="roof">
-        <span class="tag">New roof, no tear-off</span>
-        <h3>Crazy Seal lifetime roofs</h3>
-        <p>Tired of chasing leaks and re-caulking every year? We install the Crazy Seal roof system: a seamless coating that goes on over your existing RV roof and seals the seams, vents and edges in one piece.</p>
+      <a class="btn solid" href="tel:+13182900283">Talk through your house</a>
+    </div>
+    <div>
+      <div class="wp" role="group" aria-label="Demo wall panel">
+        <header><span>Home</span><small>Demo panel</small></header>
+        <div class="tiles">
+          <button type="button" aria-pressed="true">Porch lights<small>On</small></button>
+          <button type="button" aria-pressed="false">Patio screens<small>Up</small></button>
+          <button type="button" aria-pressed="false">Front gate<small>Closed</small></button>
+          <button type="button" aria-pressed="true">Roofline show<small>Warm white</small></button>
+          <button type="button" aria-pressed="false">Movie night<small>Scene</small></button>
+          <button type="button" aria-pressed="false">Goodnight<small>Scene</small></button>
+        </div>
       </div>
-      <a class="btn solid" href="tel:+13182900283">Call or text (318) 290-0283</a>
+      <p class="wpnote">Tap a tile. This is the kind of panel we put on your wall.</p>
     </div>
   </div>
 </section>
-
-<style>
-.trust .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:start}
-.trust h2 em{font-style:normal;color:var(--amber)}
-.trust ol{margin:0;padding:0;list-style:none;display:grid;gap:14px}
-.trust li{background:var(--night-2);border:1px solid #17393d;border-left:4px solid var(--amber);border-radius:10px;padding:16px 18px}
-.trust li b{display:block;font-family:var(--display);font-size:24px;text-transform:uppercase;letter-spacing:.01em}
-.trust li span{color:#d3ddd9}
-.said{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.said small{color:var(--muted);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:12px;width:100%}
-.said i{font-style:normal;font-size:13px;font-weight:600;border:1px solid #2b5458;border-radius:999px;padding:4px 10px;color:#cfe6e3}
-@media (max-width:760px){.trust .wrap{grid-template-columns:1fr}}
-</style>
-<section class="band trust" id="why">
+<section class="band trust alt" id="why">
   <div class="wrap">
     <div>
       <h2>We show you the problem. <em>We don&rsquo;t guess with your money.</em></h2>
@@ -346,17 +171,7 @@ h1,h2,h3{font-family:var(--display);text-transform:uppercase;line-height:.95;mar
     </ol>
   </div>
 </section>
-
-<style>
-.how{background:var(--night-2);border-block:1px solid #17393d}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;counter-reset:s;padding:0;margin:0;list-style:none}
-.steps li{counter-increment:s;min-width:0}
-.steps li::before{content:counter(s);font:900 64px/1 var(--display);color:var(--amber);display:block}
-.steps b{font-family:var(--display);font-size:26px;text-transform:uppercase;display:block;margin:6px 0 4px}
-.steps span{color:#d3ddd9}
-@media (max-width:700px){.steps{grid-template-columns:1fr}}
-</style>
-<section class="band how">
+<section class="band how" style="background:none;border:0">
   <div class="wrap">
     <h2>How a job goes</h2>
     <p class="lede">No call centers. You talk to the person doing the work.</p>
@@ -367,19 +182,6 @@ h1,h2,h3{font-family:var(--display);text-transform:uppercase;line-height:.95;mar
     </ol>
   </div>
 </section>
-
-<style>
-.end .wrap{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
-.end h2 em{font-style:normal;color:var(--amber)}
-.contact{background:var(--cream);color:#0a2226;border-radius:16px;padding:28px}
-.contact dl{margin:0;display:grid;gap:14px}
-.contact dt{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--teal)}
-.contact dd{margin:0;font:800 30px/1.1 var(--display);overflow-wrap:anywhere}
-.contact dd a{text-decoration:none}
-.contact dd a:hover{text-decoration:underline}
-footer{border-top:1px solid #17393d;padding:22px 0 34px;color:var(--muted);font-size:14px}
-@media (max-width:760px){.end .wrap{grid-template-columns:1fr}}
-</style>
 <section class="band end" id="contact">
   <div class="wrap">
     <div>
@@ -396,37 +198,7 @@ footer{border-top:1px solid #17393d;padding:22px 0 34px;color:var(--muted);font-
   </div>
 </section>
 </main>
-
-<footer><div class="wrap">&copy; <span id="yr">2026</span> Cruse Enterprises of LA &middot; Electrical &middot; Outdoor Lighting &middot; Patio Screens &middot; RV Services &middot; Pollock, Louisiana</div></footer>
-
-<script>
-(function(){
-  var px=[].slice.call(document.querySelectorAll('.px'));
-  var shows={
-    warm:{c:['#ffd9a0'],ms:0},
-    xmas:{c:['#ff3b30','#ff3b30','#34d058','#34d058'],ms:420},
-    july:{c:['#ff3b30','#ffffff','#3b82ff'],ms:380},
-    game:{c:['#a855f7','#a855f7','#f5c518','#f5c518'],ms:420},
-    spooky:{c:['#ff7a00','#ff7a00','#9b4dff'],ms:480}
-  };
-  var still=window.matchMedia('(prefers-reduced-motion: reduce)').matches, timer=null, step=0, cur=shows.warm;
-  function paint(){px.forEach(function(p,i){p.style.color=cur.c[(i+step)%cur.c.length]});}
-  function twinkle(){px.forEach(function(p){p.style.opacity=Math.random()<.12?.55:1});}
-  function run(name){
-    cur=shows[name];step=0;clearInterval(timer);px.forEach(function(p){p.style.opacity=1});paint();
-    if(still)return;
-    timer=setInterval(cur.ms?function(){step++;paint()}:twinkle,cur.ms||700);
-  }
-  [].forEach.call(document.querySelectorAll('.shows button'),function(b){
-    b.addEventListener('click',function(){
-      [].forEach.call(document.querySelectorAll('.shows button'),function(x){x.setAttribute('aria-pressed',x===b)});
-      run(b.dataset.show);
-    });
-  });
-  run('warm');
-  [].forEach.call(document.querySelectorAll('.tiles button'),function(b){b.addEventListener('click',function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true')})});
-  document.getElementById('yr').textContent=new Date().getFullYear();
-})();
-</script>
+<footer><div class="wrap">&copy; <span id="yr">2026</span> Cruse Enterprises of LA &middot; Electrical &middot; Outdoor Lighting &middot; Patio Screens &middot; Smart Home &middot; RV Services &middot; Pollock, Louisiana</div></footer>
+<script src="site.js"></script>
 </body>
 </html>
