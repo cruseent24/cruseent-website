@@ -63,6 +63,10 @@ h1,h2,h3{font-family:var(--display);text-transform:uppercase;line-height:.95;mar
 .btn.solid{background:var(--amber);border-color:var(--amber);color:#1a1205}
 .btn:hover{transform:translateY(-2px)}
 .btn{transition:transform .15s}
+.stars{display:inline-block;margin-top:18px;text-decoration:none;color:#d3ddd9;font-weight:600}
+.stars span{color:var(--amber);letter-spacing:2px}
+.stars b{color:var(--cream)}
+.stars:hover{text-decoration:underline}
 .stage{min-width:0}
 .stage svg{width:100%;height:auto;display:block}
 .px{fill:currentColor;filter:drop-shadow(0 0 5px currentColor) drop-shadow(0 0 12px currentColor);transition:color .35s}
@@ -88,6 +92,7 @@ h1,h2,h3{font-family:var(--display);text-transform:uppercase;line-height:.95;mar
         <a class="btn" href="#services">See what we do</a>
         <a class="btn" href="#rv">RV repair</a>
       </div>
+      <a class="stars" href="https://www.google.com/maps/search/?api=1&amp;query=Cruse+Enterprises+of+LA+Pollock+LA"><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <b>4.8</b> on Google &middot; 42 reviews</a>
     </div>
     <div class="stage">
       <svg viewBox="0 0 600 400" role="img" aria-label="A back porch at night with motorized screens rolling down and color-changing lights along the roofline">
@@ -205,6 +210,34 @@ h1,h2,h3{font-family:var(--display);text-transform:uppercase;line-height:.95;mar
 </section>
 
 <style>
+.trust .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:start}
+.trust h2 em{font-style:normal;color:var(--amber)}
+.trust ol{margin:0;padding:0;list-style:none;display:grid;gap:14px}
+.trust li{background:var(--night-2);border:1px solid #17393d;border-left:4px solid var(--amber);border-radius:10px;padding:16px 18px}
+.trust li b{display:block;font-family:var(--display);font-size:24px;text-transform:uppercase;letter-spacing:.01em}
+.trust li span{color:#d3ddd9}
+.said{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.said small{color:var(--muted);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:12px;width:100%}
+.said i{font-style:normal;font-size:13px;font-weight:600;border:1px solid #2b5458;border-radius:999px;padding:4px 10px;color:#cfe6e3}
+@media (max-width:760px){.trust .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band trust" id="why">
+  <div class="wrap">
+    <div>
+      <h2>We show you the problem. <em>We don&rsquo;t guess with your money.</em></h2>
+      <p class="lede">Anybody can swap parts until something works. We find what actually failed first, and you see it for yourself before you pay for it.</p>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Cruse+Enterprises+of+LA+Pollock+LA">Read our Google reviews</a>
+      <div class="said"><small>What customers mention on Google</small><i>Fair pricing</i><i>Fast diagnosis</i><i>Explains the problem</i><i>Prompt</i><i>Trustworthy</i></div>
+    </div>
+    <ol>
+      <li><b>Diagnose first</b><span>We test and track down the real cause before anything gets replaced.</span></li>
+      <li><b>Plain talk</b><span>You get it explained in everyday terms, not shop talk.</span></li>
+      <li><b>See it yourself</b><span>If a part is bad, we show you the part and why it failed.</span></li>
+    </ol>
+  </div>
+</section>
+
+<style>
 .how{background:var(--night-2);border-block:1px solid #17393d}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;counter-reset:s;padding:0;margin:0;list-style:none}
 .steps li{counter-increment:s;min-width:0}
@@ -219,7 +252,7 @@ h1,h2,h3{font-family:var(--display);text-transform:uppercase;line-height:.95;mar
     <p class="lede">No call centers. You talk to the person doing the work.</p>
     <ol class="steps">
       <li><b>Call or text</b><span>Tell us what you need. Photos help.</span></li>
-      <li><b>We look it over</b><span>We check the job and go over what it needs with you.</span></li>
+      <li><b>We find the real problem</b><span>We check it out and show you what is going on.</span></li>
       <li><b>We do the work</b><span>Installed, tested and shown to you before we leave.</span></li>
     </ol>
   </div>
