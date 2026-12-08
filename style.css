@@ -205,6 +205,8 @@ footer{border-top:1px solid #17393d;padding:22px 0 34px;color:var(--muted);font-
 .gal figcaption b{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--amber);margin-bottom:2px}
 .gal.wide{grid-template-columns:repeat(2,minmax(0,1fr))}
 .gal.wide img{aspect-ratio:16/9}
+.gal video{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:#000}
+.gal.wide{align-items:start}
 @media (max-width:860px){.gal,.gal.wide{grid-template-columns:1fr}}
 
 .heroimg{margin:0;min-width:0}
