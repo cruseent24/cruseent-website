@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Justin's back porch preview</title>
+<meta name="claude:search" content="An interactive night-time preview of a covered back porch with a motorized patio screen, fixed gable screens and permanent roofline lights. Buttons switch between a live light show, everyday accent lighting, warm white, Christmas, game day colors and a daytime view. Dark navy page with warm gold accents, like a contractor's see-it-before-you-buy rendering.">
+<link rel="artifact-thumbnail" href="thumb.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a1418;--panel:#11222a;--ink:#eef3f4;--mute:#9fb2b8;--teal:#0c5f63;--gold:#e8a53c;--line:#21363f}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Montserrat,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--gold)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{display:flex;align-items:center;gap:14px;padding:14px 18px;max-width:1240px;margin:0 auto}
+header img{width:58px;height:58px}
+header b{display:block;font-size:18px;font-weight:800;letter-spacing:.2px}
+header span{color:var(--mute);font-size:13px}
+</style>
+<header>
+  <img src="logo.png" alt="Cruse Enterprises of LA logo">
+  <div><b>Cruse Enterprises of LA</b><span>Electrical · Outdoor Lighting · Patio Screens · (318) 290-0283</span></div>
+</header>
+
+<style>
+main{max-width:1240px;margin:0 auto;padding:0 16px 28px}
+h1{font-size:clamp(28px,5vw,46px);line-height:1.05;margin:8px 0 6px;font-weight:800}
+.sub{color:var(--mute);margin:0 0 16px;max-width:62ch}
+.stage{position:relative;aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:#000;box-shadow:0 18px 50px #0009}
+.stage img,.stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .45s}
+.hide{opacity:0}
+.tag{position:absolute;left:12px;top:12px;background:var(--teal);color:#fff;font-size:13px;font-weight:700;padding:4px 10px;border-radius:6px}
+.now{position:absolute;left:0;right:0;bottom:0;padding:22px 16px 12px;background:linear-gradient(transparent,#000c);font-size:15px}
+.now b{color:var(--gold)}
+.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:16px 0 6px}
+.modes button{min-height:52px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:600 15px Montserrat,system-ui,sans-serif;cursor:pointer;display:flex;align-items:center;gap:10px;padding:8px 14px;text-align:left}
+.modes button i{width:14px;height:14px;border-radius:50%;flex:none}
+.modes button[aria-pressed=true]{border-color:var(--gold);background:#1c2e33;box-shadow:inset 0 0 0 1px var(--gold)}
+.modes button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.note{color:var(--mute);font-size:13px;margin:4px 0 0}
+</style>
+<main>
+  <h1>Your back porch, after dark</h1>
+  <p class="sub">A preview of the motorized screen across the front, the fixed screens up in the gable, and permanent lights along the roofline. Tap a button to see what the lights can do.</p>
+  <div class="stage" id="stage">
+    <video id="vid" src="show.mp4" poster="poster_show.jpg" muted loop playsinline autoplay preload="auto"></video>
+    <img id="pic" class="hide" src="warm.jpg" alt="">
+    <span class="tag">RENDERING</span>
+    <div class="now" id="now"></div>
+  </div>
+  <div class="modes" id="modes"></div>
+  <p class="note">Rendering for illustration. Final look, light spacing and colors may vary. The lights can be set to any color and pattern from your phone.</p>
+</main>
+
+<style>
+.info{max-width:1240px;margin:0 auto;padding:8px 16px 32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.info div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+.info h2{font-size:18px;margin:0 0 6px;color:var(--gold)}
+.info p{margin:0;color:var(--mute);font-size:15px}
+footer{border-top:1px solid var(--line);text-align:center;padding:22px 16px 30px;color:var(--mute);font-size:14px}
+footer b{color:var(--ink);font-size:17px;display:block;margin-bottom:4px}
+</style>
+<section class="info">
+  <div><h2>Motorized screen</h2><p>One 30 ft screen across the whole front, no center post. Bronze housing and tracks, 95% sun-block mesh, quiet motor and remote.</p></div>
+  <div><h2>Gable screens</h2><p>Matching mesh up in the top of the porch, so the whole space closes in against bugs and sun.</p></div>
+  <div><h2>Permanent lights</h2><p>Mounted along both sides of the gable and left up year-round. Everyday lighting, holidays, game days and full light shows, all from your phone.</p></div>
+</section>
+<footer>
+  <b>Questions? Call or text Jay</b>
+  <a href="tel:+13182900283">(318) 290-0283</a> · jay@cruseent.com<br>
+  Cruse Enterprises of LA · Pollock, LA
+</footer>
+
+<script>
+{
+const M=[
+  {id:'show',name:'Light show',dot:'conic-gradient(#ff3d6e,#ffd23d,#3dffb0,#3db4ff,#b33dff,#ff3d6e)',txt:'<b>Light show</b> · the two sides run their own effects and trade them over the peak'},
+  {id:'everyday',name:'Everyday lighting',dot:'radial-gradient(#ffd9a3 45%,transparent 50%)',img:'everyday.jpg',txt:'<b>Everyday lighting</b> · every few lights on, warm white, for a soft nightly look'},
+  {id:'warm',name:'All warm white',dot:'#ffc983',img:'warm.jpg',txt:'<b>All warm white</b> · every light on'},
+  {id:'christmas',name:'Christmas',dot:'linear-gradient(90deg,#ff2a1f 50%,#1fd94a 50%)',img:'christmas.jpg',txt:'<b>Christmas</b> · red, green and white'},
+  {id:'gameday',name:'Game day',dot:'linear-gradient(90deg,#8c2bff 50%,#ffb80d 50%)',img:'gameday.jpg',txt:'<b>Game day</b> · purple and gold'},
+  {id:'off',name:'Lights off',dot:'#33464d',img:'off.jpg',txt:'<b>Lights off</b> · the screens at night'},
+  {id:'day',name:'Daytime',dot:'#cfe3ea',img:'day.jpg',txt:'<b>Daytime</b> · screen down, gable screens in'}
+];
+const box=document.getElementById('modes'),vid=document.getElementById('vid'),pic=document.getElementById('pic'),now=document.getElementById('now');
+box.innerHTML=M.map(m=>`<button id="m-${m.id}" aria-pressed="false"><i style="background:${m.dot}"></i>${m.name}</button>`).join('');
+M.forEach(m=>{if(m.img){const p=new Image();p.src=m.img}});
+function pick(id){
+  const m=M.find(x=>x.id===id)||M[0];
+  box.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.id==='m-'+m.id));
+  now.innerHTML=m.txt;
+  if(m.id==='show'){pic.classList.add('hide');vid.classList.remove('hide');const p=vid.play();if(p)p.catch(()=>{})}
+  else{pic.src=m.img;pic.alt=m.name+' view of the porch';pic.classList.remove('hide');vid.classList.add('hide');setTimeout(()=>vid.pause(),450)}
+  if(location.hash!=='#'+m.id)location.hash=m.id;
+}
+box.addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(b.id.slice(2))});
+addEventListener('hashchange',()=>pick(location.hash.slice(1)));
+pick(location.hash.slice(1)||'show');
+}
+</script>
+</body>
+</html>
